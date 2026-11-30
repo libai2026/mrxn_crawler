@@ -1,44 +1,44 @@
 [
   {
+    "title": "Apache下设置自动将http跳转到https方法",
+    "url": "https://mrxn.net/jswz/Apache-http-to-https-htaccess.html",
+    "filename": "apache下设置自动将http跳转到https方法.md",
+    "asset_dir": "embedded-base64"
+  },
+  {
     "title": "Error\n                        1015",
     "url": "https://mrxn.net/jswz/CDGServer3-UnInstallApplication-sqli.html",
     "filename": "error-1015.md",
     "asset_dir": "embedded-base64"
   },
   {
-    "title": "渗透测试 - Mrxn's Blog - 专注Web安全",
+    "title": "Error\n                        1015",
+    "url": "https://mrxn.net/jswz/Disable-AMD-ULPS-to-improve-win10-openspeed.html",
+    "filename": "error-1015.md",
+    "asset_dir": "embedded-base64"
+  },
+  {
+    "title": "Error\n                        1015",
     "url": "https://mrxn.net/jswz/Infiltration",
-    "filename": "渗透测试-mrxn's-blog-专注web安全.md",
+    "filename": "error-1015.md",
+    "asset_dir": "embedded-base64"
+  },
+  {
+    "title": "Linux - Mrxn's Blog - 专注Web安全",
+    "url": "https://mrxn.net/jswz/Linux",
+    "filename": "linux-mrxn's-blog-专注web安全.md",
+    "asset_dir": "embedded-base64"
+  },
+  {
+    "title": "LiteLLM v1.84.0 安全漏洞完整分析报告",
+    "url": "https://mrxn.net/jswz/LiteLLM_v1840_security_analysis.html",
+    "filename": "litellm-v1.84.0-安全漏洞完整分析报告.md",
     "asset_dir": "embedded-base64"
   },
   {
     "title": "此文章已加密 - 请输入密码后访问",
-    "url": "https://mrxn.net/jswz/U8-DSaaS-data-leak.html",
-    "filename": "此文章已加密-请输入密码后访问.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "Error\n                        1015",
-    "url": "https://mrxn.net/jswz/U8-EIS-ConfigService-data-leak.html",
-    "filename": "error-1015.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "Error\n                        1015",
-    "url": "https://mrxn.net/jswz/U8-EIS-SyncService-upload-rce.html",
-    "filename": "error-1015.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "Error\n                        1015",
-    "url": "https://mrxn.net/jswz/U8-EIS-U8DuDuService-sql2rce.html",
-    "filename": "error-1015.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "Error\n                        1015",
     "url": "https://mrxn.net/jswz/U8-OCAPI-Update-rce.html",
-    "filename": "error-1015.md",
+    "filename": "此文章已加密-请输入密码后访问.md",
     "asset_dir": "embedded-base64"
   },
   {
@@ -48,56 +48,8 @@
     "asset_dir": "embedded-base64"
   },
   {
-    "title": "此文章已加密 - 请输入密码后访问",
-    "url": "https://mrxn.net/jswz/U8-U8Application-U8CCLoginService-data-leak.html",
-    "filename": "此文章已加密-请输入密码后访问.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "Error\n                        1015",
-    "url": "https://mrxn.net/jswz/U8-U8Application-U8LoginServices-default-passwd.html",
-    "filename": "error-1015.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "Error\n                        1015",
-    "url": "https://mrxn.net/jswz/U8-U8AuditWebSite-EmailService-sqli-rce.html",
-    "filename": "error-1015.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "Error\n                        1015",
-    "url": "https://mrxn.net/jswz/U8-U8AuditWebSite-MAService-ssrf-rce.html",
-    "filename": "error-1015.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
     "title": "Error\n                        1015",
     "url": "https://mrxn.net/jswz/U8-U8AuditWebSite-U8ForWhereServices-rce.html",
-    "filename": "error-1015.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "此文章已加密 - 请输入密码后访问",
-    "url": "https://mrxn.net/jswz/U8-U8AuditWebSite-U8Interface-data-leak.html",
-    "filename": "此文章已加密-请输入密码后访问.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "此文章已加密 - 请输入密码后访问",
-    "url": "https://mrxn.net/jswz/U8-U8AuditWebSite-WorkFlowTaskService-sqli-rce.html",
-    "filename": "此文章已加密-请输入密码后访问.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "Error\n                        1015",
-    "url": "https://mrxn.net/jswz/U8-U8BM-FBWeb-sqli.html",
-    "filename": "error-1015.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "Error\n                        1015",
-    "url": "https://mrxn.net/jswz/U8-U8KCSN-Service-sqli-rce.html",
     "filename": "error-1015.md",
     "asset_dir": "embedded-base64"
   },
@@ -109,362 +61,212 @@
   },
   {
     "title": "Error\n                        1015",
-    "url": "https://mrxn.net/jswz/U8-U8remote-GNRemote-sqli.html",
-    "filename": "error-1015.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "此文章已加密 - 请输入密码后访问",
     "url": "https://mrxn.net/jswz/U8-UFFileManagerServices-WebUploadServices-rce.html",
-    "filename": "此文章已加密-请输入密码后访问.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "此文章已加密 - 请输入密码后访问",
-    "url": "https://mrxn.net/jswz/U8-u8webapi-sqli-rce.html",
-    "filename": "此文章已加密-请输入密码后访问.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "Claude statusline 自定义配置",
-    "url": "https://mrxn.net/jswz/claude-statusline-stepup.html",
-    "filename": "claude-statusline-自定义配置.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "Error\n                        1015",
-    "url": "https://mrxn.net/jswz/crmeb-jwt-default-key-auth-bypass-rce.html",
     "filename": "error-1015.md",
     "asset_dir": "embedded-base64"
   },
   {
     "title": "Error\n                        1015",
-    "url": "https://mrxn.net/jswz/easy7-apps-WebService-GetOtherDomainServer-SSRF.html",
+    "url": "https://mrxn.net/jswz/USB-code-10-fixed.html",
+    "filename": "error-1015.md",
+    "asset_dir": "embedded-base64"
+  },
+  {
+    "title": "使用WMITools清除劫持浏览器快捷方式的流氓vbs脚本",
+    "url": "https://mrxn.net/jswz/WMITools-del_del_vbs_link.html",
+    "filename": "使用wmitools清除劫持浏览器快捷方式的流氓vbs脚本.md",
+    "asset_dir": "embedded-base64"
+  },
+  {
+    "title": "大蚂蚁 (BigAnt) 即时通讯系统 Pan/Upload/upload 文件上传漏洞",
+    "url": "https://mrxn.net/jswz/bigant-Pan-Upload-upload.html",
+    "filename": "大蚂蚁-(bigant)-即时通讯系统-panuploadupload-文件上传漏洞.md",
+    "asset_dir": "embedded-base64"
+  },
+  {
+    "title": "Error\n                        1015",
+    "url": "https://mrxn.net/jswz/bigant-ShareUrl-downloadSharedFile-fileread.html",
     "filename": "error-1015.md",
     "asset_dir": "embedded-base64"
   },
   {
     "title": "Error\n                        1015",
-    "url": "https://mrxn.net/jswz/easy7-apps-WebService-UploadOwnerImage-rce.html",
+    "url": "https://mrxn.net/jswz/bigant-addin-Upload-uploadMultipleFile-rce.html",
     "filename": "error-1015.md",
     "asset_dir": "embedded-base64"
   },
   {
     "title": "Error\n                        1015",
-    "url": "https://mrxn.net/jswz/easy7-rest-file-capture-rce.html",
-    "filename": "error-1015.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "天地伟业Easy7 /Easy7/rest/file/delete 文件删除漏洞",
-    "url": "https://mrxn.net/jswz/easy7-rest-file-delete.html",
-    "filename": "天地伟业easy7-easy7restfiledelete-文件删除漏洞.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "天地伟业Easy7 /Easy7/rest/file/deleteFile 文件删除漏洞",
-    "url": "https://mrxn.net/jswz/easy7-rest-file-deleteFile.html",
-    "filename": "天地伟业easy7-easy7restfiledeletefile-文件删除漏洞.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "天地伟业Easy7 /Easy7/rest/file/download 文件读取漏洞",
-    "url": "https://mrxn.net/jswz/easy7-rest-file-download-fileread.html",
-    "filename": "天地伟业easy7-easy7restfiledownload-文件读取漏洞.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "天地伟业Easy7 /Easy7/rest/file/downloadFile 文件读取漏洞",
-    "url": "https://mrxn.net/jswz/easy7-rest-file-downloadFile.html",
-    "filename": "天地伟业easy7-easy7restfiledownloadfile-文件读取漏洞.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "天地伟业Easy7 /Easy7/rest/file/uploadFile 文件上传漏洞",
-    "url": "https://mrxn.net/jswz/easy7-rest-file-uploadFile-rce.html",
-    "filename": "天地伟业easy7-easy7restfileuploadfile-文件上传漏洞.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "天地伟业Easy7 /Easy7/rest/file/uploadIdsHttpFile SSRF+文件写入漏洞",
-    "url": "https://mrxn.net/jswz/easy7-rest-file-uploadIdsHttpFile-rce.html",
-    "filename": "天地伟业easy7-easy7restfileuploadidshttpfile-ssrf+文件写入漏洞.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "天地伟业Easy7 uploadLedImage 文件上传漏洞",
-    "url": "https://mrxn.net/jswz/easy7-rest-file-uploadLedImage-rce.html",
-    "filename": "天地伟业easy7-uploadledimage-文件上传漏洞.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "天地伟业Easy7 getConfigInfoList SQL注入漏洞",
-    "url": "https://mrxn.net/jswz/easy7-rest-inquestRoom-getConfigInfoList-sqli.html",
-    "filename": "天地伟业easy7-getconfiginfolist-sql注入漏洞.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "天地伟业Easy7 getInquestIdByRoomId SQL注入漏洞",
-    "url": "https://mrxn.net/jswz/easy7-rest-inquestRoom-getInquestIdByRoomId-sqli.html",
-    "filename": "天地伟业easy7-getinquestidbyroomid-sql注入漏洞.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "天地伟业Easy7 isHashCameraAuth SQL注入漏洞",
-    "url": "https://mrxn.net/jswz/easy7-rest-inquestRoom-isHashCameraAuth-sqli.html",
-    "filename": "天地伟业easy7-ishashcameraauth-sql注入漏洞.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "天地伟业Easy7 queryRoomConfigs SQL注入漏洞",
-    "url": "https://mrxn.net/jswz/easy7-rest-inquestRoom-queryRoomConfigs-sqli.html",
-    "filename": "天地伟业easy7-queryroomconfigs-sql注入漏洞.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "天地伟业Easy7 queryRoomName SQL注入漏洞",
-    "url": "https://mrxn.net/jswz/easy7-rest-inquestRoom-queryRoomName-sqli.html",
-    "filename": "天地伟业easy7-queryroomname-sql注入漏洞.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "天地伟业Easy7 /Easy7/rest/user/IsPermissible SQL注入漏洞",
-    "url": "https://mrxn.net/jswz/easy7-rest-user-IsPermissible-sqli.html",
-    "filename": "天地伟业easy7-easy7restuserispermissible-sql注入漏洞.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "天地伟业Easy7 /Easy7/rest/user/getAuthorityByUserId SQL注入漏洞",
-    "url": "https://mrxn.net/jswz/easy7-rest-user-getAuthorityByUserId-sqli-2.html",
-    "filename": "天地伟业easy7-easy7restusergetauthoritybyuserid-sql注入漏洞.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "Error\n                        1015",
-    "url": "https://mrxn.net/jswz/easy7-rest-user-getAuthorityByUserId-sqli.html",
+    "url": "https://mrxn.net/jswz/bigant-admin-Upload-upload-rce.html",
     "filename": "error-1015.md",
     "asset_dir": "embedded-base64"
   },
   {
     "title": "Error\n                        1015",
-    "url": "https://mrxn.net/jswz/fumacrm-Common-LoadMailAttachFile-FileName-fileread.html",
+    "url": "https://mrxn.net/jswz/bigant-admin-dept-user_expire_post-sqli.html",
+    "filename": "error-1015.md",
+    "asset_dir": "embedded-base64"
+  },
+  {
+    "title": "大蚂蚁 (BigAnt) 即时通讯系统 admin/secret/edit SQL注入漏洞",
+    "url": "https://mrxn.net/jswz/bigant-admin-secret-edit-sqli.html",
+    "filename": "大蚂蚁-(bigant)-即时通讯系统-adminsecretedit-sql注入漏洞.md",
+    "asset_dir": "embedded-base64"
+  },
+  {
+    "title": "大蚂蚁 (BigAnt) 即时通讯系统 clearUserDevice SQL注入漏洞",
+    "url": "https://mrxn.net/jswz/bigant-admin-user-clearUserDevice-sqli.html",
+    "filename": "大蚂蚁-(bigant)-即时通讯系统-clearuserdevice-sql注入漏洞.md",
+    "asset_dir": "embedded-base64"
+  },
+  {
+    "title": "Error\n                        1015",
+    "url": "https://mrxn.net/jswz/bigant-pan-file-getFileTrueAddress-sqli.html",
     "filename": "error-1015.md",
     "asset_dir": "embedded-base64"
   },
   {
     "title": "Error\n                        1015",
-    "url": "https://mrxn.net/jswz/fumacrm-Dingding-AddInquiry-sqli.html",
+    "url": "https://mrxn.net/jswz/burp-suite-for-beginners.html",
     "filename": "error-1015.md",
     "asset_dir": "embedded-base64"
   },
   {
     "title": "Error\n                        1015",
-    "url": "https://mrxn.net/jswz/fumacrm-Dingding-Ajax-AjaxProductList-sqli.html",
-    "filename": "error-1015.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "孚盟云CRM AjaxTrackInfo.ashx SQL注入漏洞",
-    "url": "https://mrxn.net/jswz/fumacrm-Dingding-AjaxTrackInfo-sqli.html",
-    "filename": "孚盟云crm-ajaxtrackinfo.ashx-sql注入漏洞.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "孚盟云CRM ClientNameCard.aspx SQL注入漏洞",
-    "url": "https://mrxn.net/jswz/fumacrm-Dingding-Card-ClientNameCard-sqli.html",
-    "filename": "孚盟云crm-clientnamecard.aspx-sql注入漏洞.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "孚盟云CRM CustomizeReportSelectMould.aspx SQL注入漏洞",
-    "url": "https://mrxn.net/jswz/fumacrm-Dingding-CustomizeReport-CustomizeReportSelectMould-sqli.html",
-    "filename": "孚盟云crm-customizereportselectmould.aspx-sql注入漏洞.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "孚盟云CRM DingHandler.ashx SQL注入漏洞",
-    "url": "https://mrxn.net/jswz/fumacrm-Dingding-DingHandler-sqli.html",
-    "filename": "孚盟云crm-dinghandler.ashx-sql注入漏洞.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "孚盟云CRM FormDefault.aspx、FormDefaultCommon.aspx 多处SQL注入漏洞",
-    "url": "https://mrxn.net/jswz/fumacrm-Dingding-FormDefault-sqli.html",
-    "filename": "孚盟云crm-formdefault.aspx、formdefaultcommon.aspx-多处sql注入漏洞.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "孚盟云CRM OrderLook.aspx SQL注入漏洞",
-    "url": "https://mrxn.net/jswz/fumacrm-Dingding-OrderLook-sqli.html",
-    "filename": "孚盟云crm-orderlook.aspx-sql注入漏洞.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "孚盟云CRM PriceList.ashx SQL注入漏洞",
-    "url": "https://mrxn.net/jswz/fumacrm-Dingding-PriceList-sqli.html",
-    "filename": "孚盟云crm-pricelist.ashx-sql注入漏洞.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "孚盟云CRM BusiPriceOkPrint.aspx SQL注入漏洞",
-    "url": "https://mrxn.net/jswz/fumacrm-Dingding-Product-BusiPriceOkPrint-sqli.html",
-    "filename": "孚盟云crm-busipriceokprint.aspx-sql注入漏洞.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "429 Too Many Requests",
-    "url": "https://mrxn.net/jswz/fumacrm-Dingding-Product-BusinessPrice-sqli.html",
-    "filename": "429-too-many-requests.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "429 Too Many Requests",
-    "url": "https://mrxn.net/jswz/fumacrm-Dingding-Product-BusinessPriceList-sqli.html",
-    "filename": "429-too-many-requests.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "Error\n                        1015",
-    "url": "https://mrxn.net/jswz/fumacrm-Dingding-Product-BusinessPriceOk-sqli.html",
+    "url": "https://mrxn.net/jswz/chrome-update-error-code-4-0x80070005-system-level.html",
     "filename": "error-1015.md",
     "asset_dir": "embedded-base64"
   },
   {
     "title": "Error\n                        1015",
-    "url": "https://mrxn.net/jswz/fumacrm-Dingding-Product-BusinessPriceReport-sqli.html",
+    "url": "https://mrxn.net/jswz/crack-Android-screenlock.html",
+    "filename": "error-1015.md",
+    "asset_dir": "embedded-base64"
+  },
+  {
+    "title": "下载谷歌浏览器(Chrome)扩展离线安装包crx文件的简单方法",
+    "url": "https://mrxn.net/jswz/crx.html",
+    "filename": "下载谷歌浏览器(chrome)扩展离线安装包crx文件的简单方法.md",
+    "asset_dir": "embedded-base64"
+  },
+  {
+    "title": "Mrxn's Blog遭遇DDoS攻击-目前已恢复-感谢DDoS&CC的朋友",
+    "url": "https://mrxn.net/jswz/ddos-cc-protect.html",
+    "filename": "mrxn's-blog遭遇ddos攻击-目前已恢复-感谢ddos&cc的朋友.md",
+    "asset_dir": "embedded-base64"
+  },
+  {
+    "title": "Error\n                        1015",
+    "url": "https://mrxn.net/jswz/dg-ghope-vm-gho-no-iso.html",
     "filename": "error-1015.md",
     "asset_dir": "embedded-base64"
   },
   {
     "title": "Error\n                        1015",
-    "url": "https://mrxn.net/jswz/fumacrm-Dingding-Product-Inquiry-sqli.html",
+    "url": "https://mrxn.net/jswz/diy-myself-badusb.html",
     "filename": "error-1015.md",
     "asset_dir": "embedded-base64"
   },
   {
     "title": "Error\n                        1015",
-    "url": "https://mrxn.net/jswz/fumacrm-Dingding-Product-Price_detail-sqli.html",
-    "filename": "error-1015.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "孚盟云CRM ProductGrid.aspx SQL注入漏洞",
-    "url": "https://mrxn.net/jswz/fumacrm-Dingding-Product-ProductGrid-sqli.html",
-    "filename": "孚盟云crm-productgrid.aspx-sql注入漏洞.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "孚盟云CRM ProductList.aspx SQL注入漏洞",
-    "url": "https://mrxn.net/jswz/fumacrm-Dingding-Product-ProductList-sqli.html",
-    "filename": "孚盟云crm-productlist.aspx-sql注入漏洞.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "孚盟云CRM Product_field.aspx SQL注入漏洞",
-    "url": "https://mrxn.net/jswz/fumacrm-Dingding-Product-Product_field-sqli.html",
-    "filename": "孚盟云crm-product_field.aspx-sql注入漏洞.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "429 Too Many Requests",
-    "url": "https://mrxn.net/jswz/fumacrm-Dingding-WorkFlowHandler-sqli.html",
-    "filename": "429-too-many-requests.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "深科特 LEAN MES系统 AutoComplete.ashx SQL注入漏洞",
-    "url": "https://mrxn.net/jswz/lean-mes-AutoComplete-sqli.html",
-    "filename": "深科特-lean-mes系统-autocomplete.ashx-sql注入漏洞.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "Error\n                        1015",
-    "url": "https://mrxn.net/jswz/lean-mes-ChooseImage-fileupload-rce-filedel.html",
+    "url": "https://mrxn.net/jswz/diy-myself-badusb2.html",
     "filename": "error-1015.md",
     "asset_dir": "embedded-base64"
   },
   {
     "title": "Error\n                        1015",
-    "url": "https://mrxn.net/jswz/lean-mes-ChooseLineAndRes-sqli.html",
+    "url": "https://mrxn.net/jswz/dotcms-api-auditPublishing-pre-auth-sqli.html",
+    "filename": "error-1015.md",
+    "asset_dir": "embedded-base64"
+  },
+  {
+    "title": "emlog,连接数据库失败,请检查数据库信息,错误编号 2002",
+    "url": "https://mrxn.net/jswz/emlog-mysql-2002error-solved.html",
+    "filename": "emlog,连接数据库失败,请检查数据库信息,错误编号-2002.md",
+    "asset_dir": "embedded-base64"
+  },
+  {
+    "title": "Fastjson 1.2.83 默认配置下的远程代码执行漏洞",
+    "url": "https://mrxn.net/jswz/fastjson-1-2-83-default-config-rce.html",
+    "filename": "fastjson-1.2.83-默认配置下的远程代码执行漏洞.md",
+    "asset_dir": "embedded-base64"
+  },
+  {
+    "title": "Error\n                        1015",
+    "url": "https://mrxn.net/jswz/fumacrm-Dingding-Product-ProductDetail-sqli.html",
     "filename": "error-1015.md",
     "asset_dir": "embedded-base64"
   },
   {
     "title": "Error\n                        1015",
-    "url": "https://mrxn.net/jswz/lean-mes-CreateMenus-fileuplaod-rce.html",
+    "url": "https://mrxn.net/jswz/fumacrm-Dingding-ProductNewVersion-ProductDetail-sqli.html",
     "filename": "error-1015.md",
     "asset_dir": "embedded-base64"
   },
   {
     "title": "Error\n                        1015",
-    "url": "https://mrxn.net/jswz/lean-mes-DownLoad-fileread.html",
-    "filename": "error-1015.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "深科特 LEAN MES系统 EquipmentTree.ashx SQL注入漏洞",
-    "url": "https://mrxn.net/jswz/lean-mes-EquipmentTree-sqli.html",
-    "filename": "深科特-lean-mes系统-equipmenttree.ashx-sql注入漏洞.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "深科特 LEAN MES系统 /Handler/FileSync.ashx 任意文件读取/上传/删除/SSRF等多个漏洞",
-    "url": "https://mrxn.net/jswz/lean-mes-FileSync-fileupload-rce-ssrf-filerad.html",
-    "filename": "深科特-lean-mes系统-handlerfilesync.ashx-任意文件读取上传删除ssrf等多个漏洞.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "429 Too Many Requests",
-    "url": "https://mrxn.net/jswz/lean-mes-MobileAppLogin-sqli.html",
-    "filename": "429-too-many-requests.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "Error\n                        1015",
-    "url": "https://mrxn.net/jswz/lean-mes-PrintUpdate-fileupload-rce-fileread.html",
+    "url": "https://mrxn.net/jswz/fumacrm-Dingding-ProductNewVersion-ProductSelect-sqli.html",
     "filename": "error-1015.md",
     "asset_dir": "embedded-base64"
   },
   {
     "title": "Error\n                        1015",
-    "url": "https://mrxn.net/jswz/lean-mes-SMTLoadingMaterial-sqli.html",
+    "url": "https://mrxn.net/jswz/fumacrm-Dingding-Provider-ProviderList-sqli.html",
+    "filename": "error-1015.md",
+    "asset_dir": "embedded-base64"
+  },
+  {
+    "title": "关于 windows10 使用 usb 共享网络上网时 电脑卡得飞起的解决办法",
+    "url": "https://mrxn.net/jswz/how-to-Improve-the-fluency-of-use-usb-sharing-network.html",
+    "filename": "关于-windows10-使用-usb-共享网络上网时-电脑卡得飞起的解决办法.md",
+    "asset_dir": "embedded-base64"
+  },
+  {
+    "title": "如何下载淘宝视频?Mrxn分享个人下载心得体会和方法",
+    "url": "https://mrxn.net/jswz/how-to-downloads-taobao-videos.html",
+    "filename": "如何下载淘宝视频mrxn分享个人下载心得体会和方法.md",
+    "asset_dir": "embedded-base64"
+  },
+  {
+    "title": "主页被360篡改之使用IE搞定这个流氓",
+    "url": "https://mrxn.net/jswz/ie-homepage-fuck360.html",
+    "filename": "主页被360篡改之使用ie搞定这个流氓.md",
+    "asset_dir": "embedded-base64"
+  },
+  {
+    "title": "lnmp配置nginx扩展PageSpeed,Brotli等优化总结（仅供参考）",
+    "url": "https://mrxn.net/jswz/lnmp_PageSpeed_Brotli.html",
+    "filename": "lnmp配置nginx扩展pagespeed,brotli等优化总结（仅供参考）.md",
+    "asset_dir": "embedded-base64"
+  },
+  {
+    "title": "Error\n                        1015",
+    "url": "https://mrxn.net/jswz/lnmp_install_nextcloud13.html",
     "filename": "error-1015.md",
     "asset_dir": "embedded-base64"
   },
   {
     "title": "Error\n                        1015",
-    "url": "https://mrxn.net/jswz/lean-mes-SetDataSource-sqli.html",
+    "url": "https://mrxn.net/jswz/net-speeder-vsp.html",
     "filename": "error-1015.md",
     "asset_dir": "embedded-base64"
   },
   {
     "title": "Error\n                        1015",
-    "url": "https://mrxn.net/jswz/lean-mes-TestManagePlatform-sqli.html",
+    "url": "https://mrxn.net/jswz/netsafe",
     "filename": "error-1015.md",
     "asset_dir": "embedded-base64"
   },
   {
-    "title": "深科特 LEAN MES系统 UploadHander.ashx 文件上传漏洞",
-    "url": "https://mrxn.net/jswz/lean-mes-UploadHander-fileuplaod-rce.html",
-    "filename": "深科特-lean-mes系统-uploadhander.ashx-文件上传漏洞.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "深科特 LEAN MES系统 UploadPortraits.ashx 文件上传漏洞",
-    "url": "https://mrxn.net/jswz/lean-mes-UploadPortraits-fileupload-rce.html",
-    "filename": "深科特-lean-mes系统-uploadportraits.ashx-文件上传漏洞.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "mdserver-web(夸父面板)≤0.18.4 多处未授权访问 + 信息泄露 + RCE 漏洞分析",
-    "url": "https://mrxn.net/jswz/mdserver-web-unauthentication-bypass-rce.html",
-    "filename": "mdserver-web(夸父面板)≤0.18.4-多处未授权访问-+-信息泄露-+-rce-漏洞分析.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "nginx2root-从nginx请求到宿主机root远程代码执行漏洞",
+    "title": "Error\n                        1015",
     "url": "https://mrxn.net/jswz/nginx2root-nginx-rce.html",
-    "filename": "nginx2root-从nginx请求到宿主机root远程代码执行漏洞.md",
+    "filename": "error-1015.md",
+    "asset_dir": "embedded-base64"
+  },
+  {
+    "title": "Nuclei Template Creator：AI 驱动的 Nuclei 模板创建skills",
+    "url": "https://mrxn.net/jswz/nuclei-template-creator.html",
+    "filename": "nuclei-template-creator：ai-驱动的-nuclei-模板创建skills.md",
     "asset_dir": "embedded-base64"
   },
   {
@@ -474,111 +276,69 @@
     "asset_dir": "embedded-base64"
   },
   {
-    "title": "PHP “php2shell”（CVE-2026-109618/109619）：从 session.upload_progress 到多条 RCE 攻击链",
+    "title": "利用file_put_contents()函数写shell的小trick",
+    "url": "https://mrxn.net/jswz/php-file_put_contents_w-shell.html",
+    "filename": "利用file_put_contents()函数写shell的小trick.md",
+    "asset_dir": "embedded-base64"
+  },
+  {
+    "title": "Error\n                        1015",
     "url": "https://mrxn.net/jswz/php-session-upload_progress-rce-fixes-ways.html",
-    "filename": "php-“php2shell”（cve-2026-109618109619）：从-session.upload_progress-到多条-rce-攻击链.md",
+    "filename": "error-1015.md",
     "asset_dir": "embedded-base64"
   },
   {
-    "title": "此文章已加密 - 请输入密码后访问",
+    "title": "Error\n                        1015",
     "url": "https://mrxn.net/jswz/php2shell-cve-2026-109618-php-session-state-uaf-rce.html",
-    "filename": "此文章已加密-请输入密码后访问.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "Error\n                        1015",
-    "url": "https://mrxn.net/jswz/powerjob-friend-process-rce.html",
     "filename": "error-1015.md",
     "asset_dir": "embedded-base64"
   },
   {
     "title": "Error\n                        1015",
-    "url": "https://mrxn.net/jswz/sangfor_osm-SNMP-save_SNMP-rce.html",
+    "url": "https://mrxn.net/jswz/python-improve-windows-netcard.html",
     "filename": "error-1015.md",
     "asset_dir": "embedded-base64"
   },
   {
     "title": "Error\n                        1015",
-    "url": "https://mrxn.net/jswz/sangfor_osm-cssp-app-upload_file-rce.html",
+    "url": "https://mrxn.net/jswz/subdomain-discovery-with-nmap-and-custom-subdomain-files.html",
+    "filename": "error-1015.md",
+    "asset_dir": "embedded-base64"
+  },
+  {
+    "title": "sublime text3安装phpfmt插件格式化php",
+    "url": "https://mrxn.net/jswz/sublime-text-3-phpfmt-how-work-installation.html",
+    "filename": "sublime-text3安装phpfmt插件格式化php.md",
+    "asset_dir": "embedded-base64"
+  },
+  {
+    "title": "实测绕过腾达某型号路由器后台登陆认证，获得管理权限",
+    "url": "https://mrxn.net/jswz/tenda-authentic-bypass.html",
+    "filename": "实测绕过腾达某型号路由器后台登陆认证，获得管理权限.md",
+    "asset_dir": "embedded-base64"
+  },
+  {
+    "title": "破解shc加密过的二进制脚本,此处以破解一个云免脚本为例",
+    "url": "https://mrxn.net/jswz/unshc-the-shc-decrypter.html",
+    "filename": "破解shc加密过的二进制脚本,此处以破解一个云免脚本为例.md",
+    "asset_dir": "embedded-base64"
+  },
+  {
+    "title": "Error\n                        1015",
+    "url": "https://mrxn.net/jswz/vpn-https-other.html",
     "filename": "error-1015.md",
     "asset_dir": "embedded-base64"
   },
   {
     "title": "Error\n                        1015",
-    "url": "https://mrxn.net/jswz/sangfor_osm-csspost-update-rce.html",
-    "filename": "error-1015.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "深信服运维安全管理系统 port_validate 远程命令执行漏洞",
-    "url": "https://mrxn.net/jswz/sangfor_osm-ip_and_port-port_validate-rce.html",
-    "filename": "深信服运维安全管理系统-port_validate-远程命令执行漏洞.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "深信服运维安全管理系统 generate_certificate 远程命令执行漏洞",
-    "url": "https://mrxn.net/jswz/sangfor_osm-outServices-generate_certificate-rce.html",
-    "filename": "深信服运维安全管理系统-generate_certificate-远程命令执行漏洞.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "深信服运维安全管理系统 down_load 远程命令执行漏洞",
-    "url": "https://mrxn.net/jswz/sangfor_osm-subforeign-audit-down_load-rce.html",
-    "filename": "深信服运维安全管理系统-down_load-远程命令执行漏洞.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "429 Too Many Requests",
-    "url": "https://mrxn.net/jswz/sangfor_osm-subforeign-audit-get_clip_img-rce.html",
-    "filename": "429-too-many-requests.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "Error\n                        1015",
-    "url": "https://mrxn.net/jswz/sangfor_osm-subforeign-audit-remote_get_clip_img-rce.html",
+    "url": "https://mrxn.net/jswz/windows-file-relevance.html",
     "filename": "error-1015.md",
     "asset_dir": "embedded-base64"
   },
   {
     "title": "Error\n                        1015",
-    "url": "https://mrxn.net/jswz/sangfor_osm-system-concentration_management-del_patch-rce.html",
+    "url": "https://mrxn.net/jswz/windows-password-by-pass.html",
     "filename": "error-1015.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "Error\n                        1015",
-    "url": "https://mrxn.net/jswz/sangfor_osm-system-concentration_management-install_patch-rce.html",
-    "filename": "error-1015.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "Error\n                        1015",
-    "url": "https://mrxn.net/jswz/sangfor_osm-system-concentration_management-uninstall_patch-rce.html",
-    "filename": "error-1015.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "深信服运维安全管理系统 save_strategy 远程命令执行漏洞",
-    "url": "https://mrxn.net/jswz/sangfor_osm-system-node_management-save_strategy-rce.html",
-    "filename": "深信服运维安全管理系统-save_strategy-远程命令执行漏洞.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "深信服运维安全管理系统 upload_CN 远程命令执行漏洞",
-    "url": "https://mrxn.net/jswz/sangfor_osm-system-version-upload_CN-rce.html",
-    "filename": "深信服运维安全管理系统-upload_cn-远程命令执行漏洞.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "深信服运维安全管理系统 update_date 远程命令执行漏洞",
-    "url": "https://mrxn.net/jswz/sangfor_osm-timeSet-update_date-rce.html",
-    "filename": "深信服运维安全管理系统-update_date-远程命令执行漏洞.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "429 Too Many Requests",
-    "url": "https://mrxn.net/jswz/v2board-data-leak-authentication-bypass.html",
-    "filename": "429-too-many-requests.md",
     "asset_dir": "embedded-base64"
   },
   {
@@ -588,51 +348,51 @@
     "asset_dir": "embedded-base64"
   },
   {
-    "title": "Error\n                        1015",
+    "title": "此文章已加密 - 请输入密码后访问",
     "url": "https://mrxn.net/jswz/yongyou-GRP-U8Cloud-getSjjk-sqli.html",
+    "filename": "此文章已加密-请输入密码后访问.md",
+    "asset_dir": "embedded-base64"
+  },
+  {
+    "title": "用友U8Cloud XChangeServlet SQL注入漏洞+XXE漏洞",
+    "url": "https://mrxn.net/jswz/yonyou-u8c-XChangeServlet-xxe-sqli.html",
+    "filename": "用友u8cloud-xchangeservlet-sql注入漏洞+xxe漏洞.md",
+    "asset_dir": "embedded-base64"
+  },
+  {
+    "title": "Error\n                        1015",
+    "url": "https://mrxn.net/jswz/yonyou-u8c-extsystem-dst-sqli.html",
     "filename": "error-1015.md",
     "asset_dir": "embedded-base64"
   },
   {
     "title": "Error\n                        1015",
-    "url": "https://mrxn.net/jswz/yonyou-APIProxyHandler-ssrf.html",
-    "filename": "error-1015.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "Error\n                        1015",
-    "url": "https://mrxn.net/jswz/yonyou-nc-IMsgCenterWebService-resetInvacationInfoByUsercode-sqli.html",
-    "filename": "error-1015.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "此文章已加密 - 请输入密码后访问",
     "url": "https://mrxn.net/jswz/youjiasoft-Api-Default-GetApiParams-data-leak.html",
+    "filename": "error-1015.md",
+    "asset_dir": "embedded-base64"
+  },
+  {
+    "title": "Error\n                        1015",
+    "url": "https://mrxn.net/jswz/youjiasoft-HttpUploadHandler-rce.html",
+    "filename": "error-1015.md",
+    "asset_dir": "embedded-base64"
+  },
+  {
+    "title": "Error\n                        1015",
+    "url": "https://mrxn.net/jswz/youjiasoft-ORDER-CGHH-sqli.html",
+    "filename": "error-1015.md",
+    "asset_dir": "embedded-base64"
+  },
+  {
+    "title": "此文章已加密 - 请输入密码后访问",
+    "url": "https://mrxn.net/jswz/youjiasoft-Order-CheckVipRechargeRefund-sqli.html",
     "filename": "此文章已加密-请输入密码后访问.md",
     "asset_dir": "embedded-base64"
   },
   {
     "title": "此文章已加密 - 请输入密码后访问",
-    "url": "https://mrxn.net/jswz/youjiasoft-HttpUploadHandler-rce.html",
-    "filename": "此文章已加密-请输入密码后访问.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "429 Too Many Requests",
-    "url": "https://mrxn.net/jswz/youjiasoft-ORDER-CGHH-sqli.html",
-    "filename": "429-too-many-requests.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "Error\n                        1015",
-    "url": "https://mrxn.net/jswz/youjiasoft-Order-CheckVipRechargeRefund-sqli.html",
-    "filename": "error-1015.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "Error\n                        1015",
     "url": "https://mrxn.net/jswz/youjiasoft-Order-GetInfoByPrintType-sqli.html",
-    "filename": "error-1015.md",
+    "filename": "此文章已加密-请输入密码后访问.md",
     "asset_dir": "embedded-base64"
   },
   {
@@ -648,33 +408,33 @@
     "asset_dir": "embedded-base64"
   },
   {
-    "title": "此文章已加密 - 请输入密码后访问",
+    "title": "Error\n                        1015",
     "url": "https://mrxn.net/jswz/youjiasoft-Pos-GetAccountList-data-leak.html",
+    "filename": "error-1015.md",
+    "asset_dir": "embedded-base64"
+  },
+  {
+    "title": "Error\n                        1015",
+    "url": "https://mrxn.net/jswz/youjiasoft-Public-GetAllContextMenuCustom-sqli.html",
+    "filename": "error-1015.md",
+    "asset_dir": "embedded-base64"
+  },
+  {
+    "title": "此文章已加密 - 请输入密码后访问",
+    "url": "https://mrxn.net/jswz/youjiasoft-Public-GetCommonCustList-sqli.html",
     "filename": "此文章已加密-请输入密码后访问.md",
     "asset_dir": "embedded-base64"
   },
   {
     "title": "此文章已加密 - 请输入密码后访问",
-    "url": "https://mrxn.net/jswz/youjiasoft-Public-GetAllContextMenuCustom-sqli.html",
+    "url": "https://mrxn.net/jswz/youjiasoft-Public-GetEmpPayReceiveAccount-sqli.html",
     "filename": "此文章已加密-请输入密码后访问.md",
     "asset_dir": "embedded-base64"
   },
   {
-    "title": "429 Too Many Requests",
-    "url": "https://mrxn.net/jswz/youjiasoft-Public-GetCommonCustList-sqli.html",
-    "filename": "429-too-many-requests.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "Error\n                        1015",
-    "url": "https://mrxn.net/jswz/youjiasoft-Public-GetEmpPayReceiveAccount-sqli.html",
-    "filename": "error-1015.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "Error\n                        1015",
+    "title": "此文章已加密 - 请输入密码后访问",
     "url": "https://mrxn.net/jswz/youjiasoft-Public-GetEmpZH-sqli.html",
-    "filename": "error-1015.md",
+    "filename": "此文章已加密-请输入密码后访问.md",
     "asset_dir": "embedded-base64"
   },
   {
@@ -690,33 +450,33 @@
     "asset_dir": "embedded-base64"
   },
   {
-    "title": "此文章已加密 - 请输入密码后访问",
+    "title": "Error\n                        1015",
     "url": "https://mrxn.net/jswz/youjiasoft-Public-SaveCancelDefaultQueryConditionGroup-sqli.html",
+    "filename": "error-1015.md",
+    "asset_dir": "embedded-base64"
+  },
+  {
+    "title": "Error\n                        1015",
+    "url": "https://mrxn.net/jswz/youjiasoft-Public-SaveDefaultQueryConditionGroup-sqli.html",
+    "filename": "error-1015.md",
+    "asset_dir": "embedded-base64"
+  },
+  {
+    "title": "此文章已加密 - 请输入密码后访问",
+    "url": "https://mrxn.net/jswz/youjiasoft-Public-SaveQueryConditionGroup-sqli.html",
     "filename": "此文章已加密-请输入密码后访问.md",
     "asset_dir": "embedded-base64"
   },
   {
     "title": "此文章已加密 - 请输入密码后访问",
-    "url": "https://mrxn.net/jswz/youjiasoft-Public-SaveDefaultQueryConditionGroup-sqli.html",
+    "url": "https://mrxn.net/jswz/youjiasoft-Public-SaveQueryConditionGroupName-sqli.html",
     "filename": "此文章已加密-请输入密码后访问.md",
     "asset_dir": "embedded-base64"
   },
   {
-    "title": "429 Too Many Requests",
-    "url": "https://mrxn.net/jswz/youjiasoft-Public-SaveQueryConditionGroup-sqli.html",
-    "filename": "429-too-many-requests.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "Error\n                        1015",
-    "url": "https://mrxn.net/jswz/youjiasoft-Public-SaveQueryConditionGroupName-sqli.html",
-    "filename": "error-1015.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "Error\n                        1015",
+    "title": "此文章已加密 - 请输入密码后访问",
     "url": "https://mrxn.net/jswz/youjiasoft-Repair-GetNewStatusJJD-sqli.html",
-    "filename": "error-1015.md",
+    "filename": "此文章已加密-请输入密码后访问.md",
     "asset_dir": "embedded-base64"
   },
   {
@@ -732,15 +492,15 @@
     "asset_dir": "embedded-base64"
   },
   {
-    "title": "此文章已加密 - 请输入密码后访问",
+    "title": "Error\n                        1015",
     "url": "https://mrxn.net/jswz/youjiasoft-Report-GetBenYeClass-sqli.html",
-    "filename": "此文章已加密-请输入密码后访问.md",
+    "filename": "error-1015.md",
     "asset_dir": "embedded-base64"
   },
   {
-    "title": "此文章已加密 - 请输入密码后访问",
+    "title": "Error\n                        1015",
     "url": "https://mrxn.net/jswz/youjiasoft-Report-ReportClassAll-sqli.html",
-    "filename": "此文章已加密-请输入密码后访问.md",
+    "filename": "error-1015.md",
     "asset_dir": "embedded-base64"
   },
   {
@@ -750,15 +510,15 @@
     "asset_dir": "embedded-base64"
   },
   {
-    "title": "Error\n                        1015",
+    "title": "此文章已加密 - 请输入密码后访问",
     "url": "https://mrxn.net/jswz/youjiasoft-Report-Upload-UploadFormImg-rce-2.html",
-    "filename": "error-1015.md",
+    "filename": "此文章已加密-请输入密码后访问.md",
     "asset_dir": "embedded-base64"
   },
   {
-    "title": "Error\n                        1015",
+    "title": "此文章已加密 - 请输入密码后访问",
     "url": "https://mrxn.net/jswz/youjiasoft-Saler-Unit_CreateDynamicGridHead-sqli.html",
-    "filename": "error-1015.md",
+    "filename": "此文章已加密-请输入密码后访问.md",
     "asset_dir": "embedded-base64"
   },
   {
@@ -774,15 +534,15 @@
     "asset_dir": "embedded-base64"
   },
   {
-    "title": "此文章已加密 - 请输入密码后访问",
+    "title": "Error\n                        1015",
     "url": "https://mrxn.net/jswz/youjiasoft-Sys-GetDefault-sqli.html",
-    "filename": "此文章已加密-请输入密码后访问.md",
+    "filename": "error-1015.md",
     "asset_dir": "embedded-base64"
   },
   {
-    "title": "429 Too Many Requests",
+    "title": "Error\n                        1015",
     "url": "https://mrxn.net/jswz/youjiasoft-Sysconfig-GetZtnameSet-file-read.html",
-    "filename": "429-too-many-requests.md",
+    "filename": "error-1015.md",
     "asset_dir": "embedded-base64"
   },
   {
@@ -792,15 +552,15 @@
     "asset_dir": "embedded-base64"
   },
   {
-    "title": "Error\n                        1015",
+    "title": "此文章已加密 - 请输入密码后访问",
     "url": "https://mrxn.net/jswz/youjiasoft-VIPCard-GetVIPCardCode-sqli.html",
-    "filename": "error-1015.md",
+    "filename": "此文章已加密-请输入密码后访问.md",
     "asset_dir": "embedded-base64"
   },
   {
-    "title": "Error\n                        1015",
+    "title": "此文章已加密 - 请输入密码后访问",
     "url": "https://mrxn.net/jswz/youjiasoft-VIPCard-GetVIPCodeByKey-sqli.html",
-    "filename": "error-1015.md",
+    "filename": "此文章已加密-请输入密码后访问.md",
     "asset_dir": "embedded-base64"
   },
   {
@@ -816,27 +576,27 @@
     "asset_dir": "embedded-base64"
   },
   {
-    "title": "此文章已加密 - 请输入密码后访问",
+    "title": "Error\n                        1015",
     "url": "https://mrxn.net/jswz/youjiasoft-baseinfo-GetLoginUserImg-sqli.html",
+    "filename": "error-1015.md",
+    "asset_dir": "embedded-base64"
+  },
+  {
+    "title": "Error\n                        1015",
+    "url": "https://mrxn.net/jswz/youjiasoft-baseinfo-GetParentIDInfoByTabName-sqli.html",
+    "filename": "error-1015.md",
+    "asset_dir": "embedded-base64"
+  },
+  {
+    "title": "此文章已加密 - 请输入密码后访问",
+    "url": "https://mrxn.net/jswz/youjiasoft-baseinfo-Image-sqli.html",
     "filename": "此文章已加密-请输入密码后访问.md",
     "asset_dir": "embedded-base64"
   },
   {
-    "title": "429 Too Many Requests",
-    "url": "https://mrxn.net/jswz/youjiasoft-baseinfo-GetParentIDInfoByTabName-sqli.html",
-    "filename": "429-too-many-requests.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "Error\n                        1015",
-    "url": "https://mrxn.net/jswz/youjiasoft-baseinfo-Image-sqli.html",
-    "filename": "error-1015.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "Error\n                        1015",
+    "title": "此文章已加密 - 请输入密码后访问",
     "url": "https://mrxn.net/jswz/youjiasoft-baseinfo-getOpersmap-sqli.html",
-    "filename": "error-1015.md",
+    "filename": "此文章已加密-请输入密码后访问.md",
     "asset_dir": "embedded-base64"
   },
   {
@@ -852,15 +612,9 @@
     "asset_dir": "embedded-base64"
   },
   {
-    "title": "此文章已加密 - 请输入密码后访问",
+    "title": "Error\n                        1015",
     "url": "https://mrxn.net/jswz/youjiasoft-smart-env-setup.html",
-    "filename": "此文章已加密-请输入密码后访问.md",
-    "asset_dir": "embedded-base64"
-  },
-  {
-    "title": "zcode 配置使用MiniMax-M3",
-    "url": "https://mrxn.net/jswz/zcode-MiniMax-M3-nvalid-thinking-type.html",
-    "filename": "zcode-配置使用minimax-m3.md",
+    "filename": "error-1015.md",
     "asset_dir": "embedded-base64"
   }
 ]

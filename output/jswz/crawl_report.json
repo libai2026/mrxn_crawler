@@ -1,8 +1,8 @@
 {
   "summary": {
-    "discovered_pages": 13,
-    "candidate_articles": 144,
-    "success_articles": 144,
+    "discovered_pages": 20,
+    "candidate_articles": 103,
+    "success_articles": 103,
     "failed_articles": 0
   },
   "failed": []
