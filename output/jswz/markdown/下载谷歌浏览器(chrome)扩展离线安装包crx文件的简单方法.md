@@ -22,14 +22,6 @@ asset_dir: embedded-base64
 
 **操作步骤**：
 
-深入探索
-
-评估网络安全
-
-学习编程课程
-
-网络安全
-
 1.**打开扩展介绍页面** (在 三道杠图标>工具>扩展程序 里相应扩展的"访问网站"处也可以获得)  
 比如："https://chrome.google.com/webstore/detail/gighmmpiobklfepjocnamgkkbiglidom"
 

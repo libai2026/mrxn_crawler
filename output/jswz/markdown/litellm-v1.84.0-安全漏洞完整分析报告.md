@@ -8,8 +8,6 @@ asset_dir: embedded-base64
 
 > 分析方法：GHSA 分析器五阶段框架（提取→定位→验证→分析→证明）  
 > 覆盖范围：v1.84.0 Release Note 中全部 23 个安全相关 PR
->
-> 咨询网络安全
 
 ---
 
@@ -34,8 +32,6 @@ asset_dir: embedded-base64
 **[漏洞](https://mrxn.net/tag/%E6%BC%8F%E6%B4%9E "标签：漏洞")类型**: 认证绕过 (CWE-290)  
 **修复文件**: `litellm/proxy/_experimental/mcp_server/auth/user_api_key_auth_mcp.py`
 
-学习网络安全
-
 **代码差异**:
 
 ```
@@ -44,8 +40,6 @@ asset_dir: embedded-base64
 ```
 
 **攻击向量**: 在 URL 的 query string 中注入 `.well-known` 子字符串（如 `?redirect=.well-known`），使请求被误判为公开路由，跳过认证。
-
-评估网络安全
 
 **OAuth2 Fallback**:
 
@@ -62,8 +56,6 @@ asset_dir: embedded-base64
 
 **[漏洞](https://mrxn.net/tag/%E6%BC%8F%E6%B4%9E "标签：漏洞")类型**: SSRF (CWE-918) / 凭证窃取  
 **修复文件**: `litellm/litellm_core_utils/get_llm_provider_logic.py`, `litellm/proxy/auth/auth_utils.py`
-
-学习网络安全
 
 **代码差异**:
 
@@ -86,8 +78,6 @@ asset_dir: embedded-base64
 **漏洞类型**: 授权绕过 / 权限提升 (CWE-269)  
 **修复文件**: `litellm/proxy/management_endpoints/team_endpoints.py`
 
-学习网络安全
-
 **代码差异**:
 
 ```
@@ -106,8 +96,6 @@ asset_dir: embedded-base64
 
 **漏洞类型**: 授权绕过 (CWE-863)  
 **修复文件**: `litellm/proxy/auth/auth_checks.py`
-
-学习网络安全
 
 **代码差异**:
 
